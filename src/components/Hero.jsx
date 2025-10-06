@@ -1,5 +1,6 @@
 import React from 'react';
 import { ChevronDown, Github, Linkedin, Mail, Download } from 'lucide-react';
+import pic from '../assets/basitimg.jpg'
 
 const Hero = () => {
   const scrollToAbout = () => {
@@ -10,7 +11,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">
+    <section id="home" className="h-200 flex items-center justify-center relative overflow-hidden">
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-indigo-900/20 via-purple-900/10 to-pink-900/20"></div>
       
@@ -23,6 +24,16 @@ const Hero = () => {
                 Mustapha A'Basit Olamide
               </span>
             </h1>
+
+
+            <div className='mx-85'>
+              <img
+              src={pic}
+              alt="Profile Picture"
+              className="w-70 h-auto object-cover rounded-full shadow-lg bg-white relative justify-center "
+              />
+            </div>
+
             <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-300 font-light">
               Frontend Developer & UI/UX Enthusiast
             </h2>
@@ -42,6 +53,7 @@ const Hero = () => {
               <span>Download CV</span>
             </button>
           </div>
+
 
           <div className="flex items-center justify-center space-x-6">
             <a

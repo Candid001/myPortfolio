@@ -12,15 +12,24 @@ const Projects = () => {
       liveUrl: 'https://tic-tac-toe-omega-livid.vercel.app/',
       githubUrl: 'https://github.com/Candid001/Tic-Tac-Toee'
     },
-    // {
-    //   id: 2,
-    //   title: 'Task Management App',
-    //   description: 'A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features. Built with modern React patterns.',
-    //   image: 'https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=800',
-    //   tags: ['React', 'Redux', 'Socket.io', 'Material-UI', 'Express'],
-    //   liveUrl: 'https://example.com',
-    //   githubUrl: 'https://github.com/example'
-    // }
+    {
+      id: 2,
+      title: 'Jiji Clone App',
+      description: 'This is a clone of Jiji e-commerce website using React, focusing on functionality and responsive design skills.',
+      image: 'https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=800',
+      tags: ['React', 'JavaScript', 'Tailwind'],
+      liveUrl: 'https://github.com/Candid001/Jiji-Clone-Team-Larva2.git',
+      githubUrl: 'https://github.com/Candid001/Jiji-Clone-Team-Larva2.git'
+    },
+    {
+      id: 3,
+      title: 'AliExpress Clone App',
+      description: 'A functional clone of the AliExpress e-commerce platform, developed as a hands-on project during the JavaScript learning phase to enhance and apply web development skills.',
+      image: 'https://i.postimg.cc/kGvcRQJ7/Capture.png',
+      tags: ['JavaScript', 'CSS', 'HTML'],
+      liveUrl: 'https://ali-express-clone-ebon.vercel.app/',
+      githubUrl: 'https://github.com/Candid001/AliExpress-Clone.git'
+    }
   ];
 
   return (
